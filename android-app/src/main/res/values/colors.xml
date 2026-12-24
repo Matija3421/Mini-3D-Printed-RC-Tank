@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#4CAF50</color>
+    <color name="secondary_dark">#388E3C</color>
+    <color name="secondary_light">#C8E6C9</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent">#FF9800</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error_background">#FFEBEE</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#FFFFFF</color>
+    <color name="error_text">#D32F2F</color>
+    
+    <!-- Button Colors -->
+    <color name="button_connect">#4CAF50</color>
+    <color name="button_disconnect">#F44336</color>
+    <color name="button_disabled">#CCCCCC</color>
+    
+    <!-- Slider Colors -->
+    <color name="slider_active">#4CAF50</color>
+    <color name="slider_inactive">#E0E0E0</color>
+    <color name="slider_thumb">#2196F3</color>
+    
+    <!-- Status Colors -->
+    <color name="status_connected">#4CAF50</color>
+    <color name="status_disconnected">#F44336</color>
+    <color name="status_connecting">#FF9800</color>
+    
+    <!-- Track Colors -->
+    <color name="left_track">#E91E63</color>
+    <color name="right_track">#2196F3</color>
+    <color name="turret_color">#FF9800</color>
+    
+    <!-- Divider -->
+    <color name="divider">#E0E0E0</color>
+</resources>

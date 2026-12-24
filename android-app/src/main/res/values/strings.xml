@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tank RC</string>
+    
+    <string name="title_device_list">Select Bluetooth Device</string>
+    <string name="title_main">Tank Controller</string>
+    
+    <!-- Main Activity Strings -->
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="status_connected">Connected: %s</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting...</string>
+    
+    <!-- Slider Labels -->
+    <string name="label_left_track">Left Track</string>
+    <string name="label_right_track">Right Track</string>
+    <string name="label_turret">Turret</string>
+    
+    <!-- Slider Accessibility -->
+    <string name="slider_left_track_desc">Left track control. Push up for forward, down for backward. Releases to center.</string>
+    <string name="slider_right_track_desc">Right track control. Push up for forward, down for backward. Releases to center.</string>
+    <string name="slider_turret_desc">Turret rotation control. Slide left to rotate left, right to rotate right. Releases to center.</string>
+    
+    <!-- Device List Activity Strings -->
+    <string name="device_list_empty">No Bluetooth devices found</string>
+    <string name="device_list_scanning">Scanning for devices...</string>
+    <string name="device_list_stop_scanning">Stop Scanning</string>
+    <string name="device_list_refresh">Refresh</string>
+    <string name="device_list_pair_new">Pair New Device</string>
+    
+    <!-- Bluetooth Permissions -->
+    <string name="permission_bluetooth_rationale">This app needs Bluetooth permission to discover and connect to your ESP32 tank controller.</string>
+    <string name="permission_location_rationale">Location permission is required for Bluetooth scanning on Android 6.0 and above.</string>
+    <string name="permission_denied">Permission denied. Please enable in settings.</string>
+    
+    <!-- Toasts -->
+    <string name="toast_bluetooth_not_supported">Bluetooth not supported on this device</string>
+    <string name="toast_bluetooth_disabled">Bluetooth is disabled. Please enable it.</string>
+    <string name="toast_connection_failed">Failed to connect to device</string>
+    <string name="toast_connection_lost">Connection lost</string>
+    <string name="toast_already_connected">Already connected</string>
+    <string name="toast_disconnected">Disconnected from device</string>
+    
+    <!-- Status Messages -->
+    <string name="status_ready">Ready to connect</string>
+    <string name="status_sending">Sending commands...</string>
+</resources>
