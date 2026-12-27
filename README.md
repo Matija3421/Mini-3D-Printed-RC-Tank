@@ -6,10 +6,10 @@ A fully 3D printed remote-controlled tank, driven by an ESP32 and controlled fro
 
 ## Features
 
-- Fully 3D printed chassis, tracks and turret
-- ESP32-based control electronics (Wi-Fi / Bluetooth)
+- Fully 3D printed chassis and turret, tracks printed from TPU
+- Working torsion beam suspension
+- ESP32-based control electronics Bluetooth
 - Custom Android app for driving
-- (add more: battery, sensors, camera, etc.)
 
 ## Repository layout
 
@@ -23,11 +23,12 @@ A fully 3D printed remote-controlled tank, driven by an ESP32 and controlled fro
 
 ## Hardware / Bill of Materials
 
-- ESP32 dev board
-- Motor driver (e.g. BTS7960 / L298N)
-- 2x DC motors (drive)
-- Battery (e.g. 2S LiPo)
-- Fasteners, bearings, TPU for tracks
+- 1x ESP32 C3 Supermini board
+- 3x Motor driver (I used RZ7888)
+- 2x N20 DC motors with reductor (I used the 100 rpm reductor, but it is a bit slow, 200 rpm might be better)
+- 1x 6 mm coreless DC motor with planetary gearbox (100 rpm is plenty fast)
+- Battery (1S LiPo or LiIon 3.7V, 200 mAh will suffice)
+- M2 and M3 bolts
 - See [docs/bom.md](docs/bom.md) for the full list
 
 ## Build it
