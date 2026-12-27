@@ -15,4 +15,3 @@
 | 11 | M2x12 mm bolts |  |
 | 1 | M2 nut | |
 
-TODO: fill in the real list with part numbers and links.
