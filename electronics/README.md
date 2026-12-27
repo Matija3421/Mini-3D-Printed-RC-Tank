@@ -6,4 +6,4 @@ The three motor drivers are connected to power, ground and have 2 input pins tha
 
 A visualization of the electrical schematic can be seen here:
 
-![Electrical schematic](images/electrical_schematic.png)
+![Electrical schematic](electrical_schematic.png)
