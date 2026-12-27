@@ -15,3 +15,8 @@
 | 11 | M2x12 mm bolts |  |
 | 1 | M2 nut | |
 
+# Example of N20 motor
+![App screenshot](docs/motorN20.png)
+
+# Example of 6 mm coreless motor
+![App screenshot](docs/motor6mm.png)
