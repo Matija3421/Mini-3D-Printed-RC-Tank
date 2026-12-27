@@ -8,7 +8,7 @@ A fully 3D printed remote-controlled tank, driven by an ESP32 and controlled fro
 
 - Fully 3D printed chassis and turret, tracks printed from TPU
 - Working torsion beam suspension
-- ESP32-based control electronics Bluetooth
+- ESP32-based control electronics (Bluetooth)
 - Custom Android app for driving
 
 ## Repository layout
