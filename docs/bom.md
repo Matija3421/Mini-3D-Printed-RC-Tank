@@ -16,7 +16,7 @@
 | 1 | M2 nut | |
 
 # Example of N20 motor
-![App screenshot](docs/motorN20.png)
+![App screenshot](motorN20.png)
 
 # Example of 6 mm coreless motor
-![App screenshot](docs/motor6mm.png)
+![App screenshot](motor6mm.png)
