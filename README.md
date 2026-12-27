@@ -38,7 +38,7 @@ A fully 3D printed remote-controlled tank, driven by an ESP32 and controlled fro
 1. 3D Print the parts listed in [cad/README.md](cad/README.md)
 2. Gather electronics listed in BOM, use the schematic in [docs/electric_schematic.md]
 3. Assemble the 3D printed parts following [docs/assembly.md](docs/assembly.md)
-4. Flash the firmware: see [ESP32_firmware/README.md](ESP32_firmware/README.md)
+4. Flash the firmware: see [ESP32 firmware/README.md](ESP32 firmware/README.md)
 5. Install the Android app: see [android-app/README.md](android-app/README.md)
 
 ## Media
