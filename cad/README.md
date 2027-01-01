@@ -12,6 +12,6 @@
 
 | File | Description | Material | Qty |
 |---|---|---|---|
-| `stl/` | all printable parts | | |
+| 'Mini Tank 3D printer files (Bambu).3mf' | All parts arranged on plates for Bambu Studio | | |
 
-Put your STL (and ideally STEP) files here.
+
