@@ -2,10 +2,11 @@
 
 ## Print settings
 
-- Material: PLA/PETG (chassis), TPU (tracks)
+- Material: PLA/PETG/ABS (chassis), TPU 92A (tracks) - the softer the better, PCTG preferably (PETG also works) for the Torsion beams - PETG/PCTG is more elastic than PLA
 - Layer height: 0.2 mm
-- Infill: 20-40% depending on part
-- Supports: only where noted
+- Infill: 20 %
+- 3 Walls
+- Supports: only where noted, block the internal supports for the turret (supports only on plate) so the gun doesn't get blocked.
 
 ## Files
 
