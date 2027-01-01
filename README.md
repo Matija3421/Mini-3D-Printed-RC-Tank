@@ -1,6 +1,6 @@
 # 3D Printed RC Tank
 
-A fully 3D printed remote-controlled tank, driven by an ESP32 and controlled from a custom Android app.
+A fully 3D printed remote-controlled tank, driven by an ESP32 and controlled from a custom Android app. You can see it in action in this video: https://youtu.be/S7Nv_QAmt3E
 
 ![Tank hero photo](tank_rotation_v7_crop_2x_fast.gif)
 
