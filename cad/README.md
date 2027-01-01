@@ -6,7 +6,7 @@
 - Layer height: 0.2 mm
 - Infill: 20 %
 - 3 Walls
-- Supports: only where noted, block the internal supports for the turret (supports only on plate) so the gun doesn't get blocked.
+- Supports: Can and should be used almost everywhere. Be careful to block the internal supports for the turret (supports only on plate) so the gun doesn't get blocked. The tracks also don't need supports.
 
 ## Files
 
