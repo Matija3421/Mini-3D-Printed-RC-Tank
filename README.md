@@ -2,7 +2,7 @@
 
 A fully 3D printed remote-controlled tank, driven by an ESP32 and controlled from a custom Android app.
 
-![Tank hero photo](tank_rotation_v7_crop_2x_fast.gif)
+![Tank hero photo](tank_rotating.gif)
 
 ## Features
 
