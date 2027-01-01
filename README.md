@@ -40,10 +40,6 @@ A fully 3D printed remote-controlled tank, driven by an ESP32 and controlled fro
 4. Flash the firmware: see [ESP32_firmware/README.md](ESP32_firmware/README.md)
 5. Install the Android app from the releases: see [android-app/README.md](android-app/README.md)
 
-## Media
-
-- Photos: [`media/photos/`](media/photos/)
-- Videos: [`media/videos/`](media/videos/)
 
 ## License
 
