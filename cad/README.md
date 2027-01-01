@@ -13,6 +13,6 @@
 | File | Description | Material | Qty |
 |---|---|---|---|
 | 'Mini Tank 3D printer files (Bambu).3mf' | All parts arranged on plates for Bambu Studio | Mixed | 1 |
-| 'Mini Tank 3D printer files (Bambu).3mf' | All parts arranged on plates for Bambu Studio | Mixed | 1 |
+| 'Step files' | Contains step files for the individual parts | Mixed | 1 |
 
 
