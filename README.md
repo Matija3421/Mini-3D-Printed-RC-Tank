@@ -18,7 +18,6 @@ A fully 3D printed remote-controlled tank, driven by an ESP32 and controlled fro
 | `cad/` | 3D print files (STL/STEP) and print settings |
 | `ESP32 firmware/` | ESP32 Arduino / PlatformIO source code |
 | `android-app/` | Android controller app source |
-| `media/` | Photos and videos of the tank in action |
 | `docs/` | Assembly guide, wiring diagrams, BOM |
 
 ## Hardware / Bill of Materials
